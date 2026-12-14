@@ -16,3 +16,11 @@ Source scripts are published in [Kings-shop/projects/free-api-signals](https://g
 ## Safety
 
 Designed for public, no-key APIs only. Do not add API keys, tokens, or private data to this repository.
+
+## Roadmap
+
+- [ ] Cache responses locally and respect rate limits
+- [ ] SQLite history with public data only
+- [ ] Tests with recorded dummy responses
+
+Beginner project, built with AI assistance. Respect each API's terms and rate limits.
